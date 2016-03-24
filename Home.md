@@ -1,10 +1,10 @@
 # Initial Project Statement
 
 ## Objective
-The goal for this project is to make an app were user can design their own grade calculator and tracker with ease. 
+The goal for this project is to make an app were user can design their own grade calculating system and tracker with ease. 
 
 ## Motivations
-I personally find keeping track of my grades quite a challenge as teachers do not provide constant updates, and when wanting to calculate my grades I hit a level of uncertainty as there is a specific system or style of grading a student per class. Therefore, I would like to develop an app were students are able to instruct these systems/styles of grading  and be able to track their grades with full certainty. 
+I personally find keeping track of my grades quite a challenge as teachers do not provide constant updates, and when wanting to calculate my grades I hit a level of uncertainty as there is a specific system or method of grading per class. Therefore, I would like to develop an app were students are able to instruct these styles of grading and be able to track their grades with full certainty. 
 
 ## Languages
 Java
@@ -16,7 +16,7 @@ Java
 
 
 ## Benefits
-The best way that this project will benefit me is through learning how to develop an app.  
+This project will benefit me by gaining the skills and experience required in app development. 
 
 ## Forseeable Challenges
-The biggest challenge I can think of is figuring out how to use Android Studio and also, how I will design the app. 
+Some challenges would be figuring out how to use Android Studio and also, how to design and set layout of the app. 
